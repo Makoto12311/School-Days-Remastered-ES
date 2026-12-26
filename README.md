@@ -12,7 +12,7 @@ Hey guys! So basically, I made a complete **Spanish translation patch** for **Sc
 ### **Descarga el juego a continuación y luego utiliza el tutorial.**
 
 
-📥[Download Game File via MediaFire]([https://www.mediafire.com/file/jdyiz6m7nk9o917/VNDrive+02.rar/file)]
+📥[Descargar archivo del juego a través de MediaFire](https://www.mediafire.com/file/jdyiz6m7nk9o917/VNDrive+02.rar/file)
 
 ---
 
